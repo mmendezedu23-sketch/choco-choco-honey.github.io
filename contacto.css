@@ -1,0 +1,128 @@
+html{
+scroll-behavior: smooth;
+}
+/* Estilos generales y del cuerpo */
+body {
+    /* Fondo principal: Un tono de café oscuro/marrón */
+    background-color: #5D4037; /* Marrón oscuro */
+    color: #EFEBE9; /* Crema/Blanco roto para el texto principal */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Encabezado general */
+.header {
+    background-color: #3E2723; /* Tono más oscuro para el encabezado */
+    color: white;
+    padding: 20px 5%;
+    text-align: center;
+}
+
+.header h1 {
+    color: #FFCC80; /* Tono de miel/crema para el título principal */
+    margin-top: 10px;
+    font-size: 2.5em;
+}
+
+/* Logo */
+.logo {
+    display: inline-block;
+    max-width: 100px; /* Tamaño máximo del contenedor del logo */
+    height: auto;
+}
+
+.logo img {
+    max-width: 100%; /* Ajusta la imagen al contenedor */
+    height: auto;
+    border-radius: 5px; /* Bordes ligeramente redondeados */
+}
+
+/* Línea divisoria */
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #A1887F; /* Café claro para el divisor */
+    margin: 20px 0;
+}
+
+/* Estilos para las secciones de los empleados */
+section {
+    background-color: #6D4C41; /* Café medio para el fondo de las secciones */
+    margin: 20px 5%;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+section h1 {
+    color: #FFCC80; /* Título de la sección en color crema/miel */
+    font-size: 1.8em;
+    border-bottom: 2px solid #A1887F;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+section h2 {
+    color: #EFEBE9; /* Nombre del empleado */
+    font-size: 1.4em;
+    margin: 10px 0;
+}
+
+section p {
+    text-align: left;
+    padding: 0 10%;
+}
+
+/* Estilo para las imágenes de los trabajadores (circulares) */
+section img {
+    width: 150px; /* Define un tamaño fijo para la imagen */
+    height: 150px;
+    border-radius: 50%; /* Esto hace que la imagen sea un círculo */
+    object-fit: cover; /* Asegura que la imagen cubra el área sin deformarse */
+    border: 5px solid #FFCC80; /* Borde color crema/miel */
+    margin-bottom: 15px;
+}
+
+/* Estilos para la sección de la frase final */
+#frase {
+    background-color: #3E2723; /* Fondo oscuro para la frase destacada */
+    text-align: center;
+    padding: 30px 20px;
+}
+
+#frase h1 {
+    font-family: "Brush Script MT", cursive; /* Fuente cursiva */
+    color: #FFEBEE; /* Color que contrasta y da sensación de dulzura */
+    font-size: 3em;
+    border-bottom: none;
+    margin-bottom: 15px;
+}
+
+#frase img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Estilo para el enlace "Volver a pagina principal" */
+a[href="index.html"] {
+    display: block;
+    width: 200px;
+    margin: 30px auto;
+    padding: 10px;
+    text-align: center;
+    background-color: #A1887F; /* Café claro */
+    color: #3E2723; /* Texto en café oscuro */
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+a[href="index.html"]:hover {
+    background-color: #BCAAA4; /* Tono más claro al pasar el mouse */
+}
